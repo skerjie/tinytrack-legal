@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TinyTrack - Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1d1d1f;
+            background: #faf8f5;
+            padding: 24px;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+        h2 { font-size: 20px; font-weight: 600; margin-top: 32px; margin-bottom: 12px; color: #1d1d1f; }
+        h3 { font-size: 16px; font-weight: 600; margin-top: 20px; margin-bottom: 8px; }
+        p, li { font-size: 15px; color: #424245; margin-bottom: 12px; }
+        ul { padding-left: 20px; margin-bottom: 12px; }
+        li { margin-bottom: 6px; }
+        .date { font-size: 13px; color: #86868b; margin-bottom: 24px; }
+        .highlight { background: #fff; border-radius: 12px; padding: 16px; margin: 16px 0; border: 1px solid #e8e5e0; }
+        a { color: #d4714a; }
+    </style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="date">Effective date: December 23, 2026</p>
+
+<p>TinyTrack ("we", "our", or "the app") is a baby tracking application developed by an independent developer. We take your family's privacy extremely seriously. This policy explains what data we collect, how it's stored, and your rights.</p>
+
+<div class="highlight">
+    <strong>Summary:</strong> Your baby care data stays on your device and in your personal iCloud account. We use limited third-party services for app analytics, crash diagnostics, remote configuration, and subscription analytics. We do not show ads, sell your data, or use your child's care records for advertising.
+</div>
+
+<h2>1. Data We Collect</h2>
+
+<h3>Baby Care Data</h3>
+<p>The app stores records you create about your child's care:</p>
+<ul>
+    <li>Feeding logs (type, duration, volume)</li>
+    <li>Sleep logs (start/end times)</li>
+    <li>Diaper change logs</li>
+    <li>Growth measurements (weight, height, head circumference)</li>
+    <li>Health records (temperature, symptoms, doctor visits)</li>
+    <li>Medication logs</li>
+    <li>Developmental milestones</li>
+    <li>Mama care logs (mood, notes)</li>
+</ul>
+
+<h3>Child Profile Information</h3>
+<ul>
+    <li>Child's name and date of birth</li>
+    <li>Profile photo (optional)</li>
+    <li>Milestone photos (optional)</li>
+</ul>
+
+<h3>App Settings</h3>
+<ul>
+    <li>Display preferences (theme, units of measurement)</li>
+    <li>Notification/reminder preferences</li>
+</ul>
+
+<h3>Purchase Information</h3>
+<ul>
+    <li>Subscription status (free/premium) - purchases are processed by Apple through StoreKit 2, and limited subscription metadata may be sent to RevenueCat for subscription analytics</li>
+</ul>
+
+<h3>Technical and Usage Data</h3>
+<p>To improve reliability and understand app usage, the app may collect limited technical data:</p>
+<ul>
+    <li>App events, feature usage, and subscription-related events</li>
+    <li>Crash diagnostics, performance data, device model, operating system version, and app version</li>
+    <li>Remote configuration values used to enable, disable, or adjust app behavior</li>
+    <li>An app installation identifier and an approximate location (such as city or country) that Firebase Analytics derives from your IP address. They are used only for analytics and are not linked to your identity</li>
+</ul>
+
+<h2>2. Data We Do NOT Collect</h2>
+<ul>
+    <li>Your name, email address, or phone number</li>
+    <li>Your precise location. The app never asks for access to location services</li>
+    <li>Advertising identifiers used for tracking</li>
+    <li>Browsing or search history</li>
+    <li>Any data from other apps on your device</li>
+</ul>
+
+<h2>3. Where Your Data Is Stored</h2>
+
+<h3>On Your Device</h3>
+<p>Your baby care data is stored locally on your iPhone using Apple's SwiftData framework. It never leaves your device unless you enable iCloud sync or export and share it yourself. The technical and usage data described in section 1 is sent to the services listed in section 5.</p>
+
+<h3>iCloud Sync (Optional)</h3>
+<p>iCloud sync is off by default. If you turn it on in the app's settings, your data is synced to your personal iCloud account via Apple's CloudKit. This allows you to access your data across multiple devices. Apple manages iCloud security and encryption. We do not have access to your iCloud data.</p>
+
+<h3>No Developer-Operated Data Servers</h3>
+<p>TinyTrack does not operate its own servers, databases, or cloud infrastructure for your baby care data. We cannot access, read, or process your child profiles, logs, notes, photos, health records, or milestones.</p>
+
+<h2>4. Data Encryption</h2>
+<p>Premium subscribers can enable AES-256-GCM encryption for sensitive data fields (notes, health records). Encrypted data is secured with a key stored in your iCloud Keychain, so your other devices can read it. We do not have access to this key. Even if someone accessed the raw database file, encrypted fields would be unreadable.</p>
+
+<h2>5. Third-Party Services</h2>
+
+<p>TinyTrack uses the following external services:</p>
+<ul>
+    <li><strong>Apple CloudKit</strong> - optional iCloud sync for your personal iCloud account. Apple manages iCloud storage, security, and encryption.</li>
+    <li><strong>Apple StoreKit 2</strong> - in-app purchases and subscription status. Apple processes all payment data.</li>
+    <li><strong>Apple Push Notifications</strong> - local reminders only. TinyTrack does not send remote push notifications from a developer-operated server.</li>
+    <li><strong>Firebase Analytics</strong> - app usage and subscription-related events, used to understand which features are used and improve the app.</li>
+    <li><strong>Firebase Crashlytics</strong> - crash reports and diagnostics, used to fix bugs and improve reliability.</li>
+    <li><strong>Firebase Remote Config</strong> - configuration values used to adjust app behavior without requiring an app update.</li>
+    <li><strong>RevenueCat</strong> - subscription analytics in observer mode. Purchases remain processed by Apple through StoreKit 2.</li>
+</ul>
+
+<div class="highlight">
+    <p><strong>Baby care data is not sent to Firebase or RevenueCat.</strong></p>
+    <p>We do not intentionally send feeding logs, sleep logs, diaper logs, growth measurements, health records, medication logs, notes, child names, birth dates, or photos to analytics, crash reporting, remote configuration, or subscription analytics services.</p>
+</div>
+
+<h2>6. Children's Privacy</h2>
+<p>TinyTrack is designed for parents and caregivers to track their baby's development. The app does not collect data directly from children. All data is entered by the parent/caregiver. We comply with COPPA (Children's Online Privacy Protection Act) and similar regulations.</p>
+
+<h2>7. Your Rights</h2>
+<p>You have full control over your data:</p>
+<ul>
+    <li><strong>Access:</strong> All your data is visible within the app at all times</li>
+    <li><strong>Export:</strong> Premium users can export data as PDF reports</li>
+    <li><strong>Delete:</strong> You can delete any individual record, any child profile, or all data at any time from within the app</li>
+    <li><strong>iCloud:</strong> You can disable iCloud sync in iOS Settings. You can delete iCloud data via Settings > Apple ID > iCloud > Manage Storage</li>
+    <li><strong>Uninstall:</strong> Deleting the app removes all local data. iCloud data can be removed separately via iOS Settings</li>
+</ul>
+
+<h2>8. Data Retention</h2>
+<p>Your baby care data exists only on your device and, if enabled, in your personal iCloud account. When you delete baby care data in the app, it is removed from local app storage and from iCloud sync according to Apple's CloudKit behavior.</p>
+<p>Technical analytics, crash diagnostics, remote configuration data, and subscription analytics may be retained by Firebase, RevenueCat, and Apple according to their own retention policies.</p>
+
+<h2>9. Security</h2>
+<ul>
+    <li>Local data is protected by iOS device encryption and your device passcode/biometrics</li>
+    <li>iCloud data is protected by Apple's iCloud encryption</li>
+    <li>Optional AES-256-GCM encryption for sensitive fields (premium feature)</li>
+    <li>Encryption keys are stored in the iOS Keychain, protected by the Secure Enclave</li>
+    <li>No baby care data is transmitted to any server we operate</li>
+</ul>
+
+<h2>10. Changes to This Policy</h2>
+<p>If we make material changes to this privacy policy, we will notify you through the app before the changes take effect. The "Effective date" at the top of this page indicates when the policy was last updated.</p>
+
+<h2>11. Contact</h2>
+<p>If you have any questions about this privacy policy or your data, please contact us:</p>
+<p>Email: <a href="mailto:andrei.palonski.ios@gmail.com">Developer email</a></p>
+
+</body>
+</html>
